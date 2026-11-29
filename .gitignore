@@ -59,3 +59,6 @@ ui/out-tsc/
 
 # Visual validation artifacts (regenerated per run)
 visual-actual/
+
+# Claude Code settings: local to each machine, never committed
+.claude/*settings*.json
